@@ -1,0 +1,577 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E946C03E-3EEB-3251-BC5A-D72D5364950C}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>flecs_static</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\Mira\build\external\flecs\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">flecs_static.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">flecs_static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\Mira\build\external\flecs\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">flecs_static.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">flecs_static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\Mira\build\external\flecs\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">flecs_static.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">flecs_static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\Mira\build\external\flecs\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">flecs_static.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">flecs_static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;flecs_STATIC;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;flecs_STATIC;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;flecs_STATIC;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;flecs_STATIC;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;flecs_STATIC;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;flecs_STATIC;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;flecs_STATIC;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;flecs_STATIC;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\Mira\external\flecs\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\Mira\external\flecs\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule F:/Mira/external/flecs/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SF:/Mira -BF:/Mira/build --check-stamp-file F:/Mira/build/external/flecs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.0\Modules\GNUInstallDirs.cmake;F:\Mira\external\flecs\cmake\target_default_compile_options.cmake;F:\Mira\external\flecs\cmake\target_default_compile_warnings.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\Mira\build\external\flecs\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule F:/Mira/external/flecs/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SF:/Mira -BF:/Mira/build --check-stamp-file F:/Mira/build/external/flecs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.0\Modules\GNUInstallDirs.cmake;F:\Mira\external\flecs\cmake\target_default_compile_options.cmake;F:\Mira\external\flecs\cmake\target_default_compile_warnings.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\Mira\build\external\flecs\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule F:/Mira/external/flecs/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SF:/Mira -BF:/Mira/build --check-stamp-file F:/Mira/build/external/flecs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.0\Modules\GNUInstallDirs.cmake;F:\Mira\external\flecs\cmake\target_default_compile_options.cmake;F:\Mira\external\flecs\cmake\target_default_compile_warnings.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\Mira\build\external\flecs\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule F:/Mira/external/flecs/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SF:/Mira -BF:/Mira/build --check-stamp-file F:/Mira/build/external/flecs/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.0\Modules\GNUInstallDirs.cmake;F:\Mira\external\flecs\cmake\target_default_compile_options.cmake;F:\Mira\external\flecs\cmake\target_default_compile_warnings.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\Mira\build\external\flecs\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\alerts.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\app.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\c_types.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\component.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\delegate.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\entity.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\entity_view.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\field.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\flecs.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\impl\field.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\impl\iter.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\impl\world.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\iter.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\lifecycle_traits.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\log.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\alerts\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\alerts\builder_i.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\alerts\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\alerts\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\app\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\app\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\component\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\doc\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\doc\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\entity\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\entity\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\enum\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\event\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\event\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\event\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\id\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\id\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\json\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\meta\cursor.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\meta\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\meta\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\meta\opaque.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\metrics\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\metrics\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\metrics\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\module\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\observer\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\observer\builder_i.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\observer\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\observer\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\pipeline\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\pipeline\builder_i.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\pipeline\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\pipeline\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\query\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\query\builder_i.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\query\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\query\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\rest\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\rest\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\script\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\script\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\script\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\stats\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\stats\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\system\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\system\builder_i.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\system\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\system\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\term\builder_i.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\term\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\term\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\timer\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\timer\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\units\decl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\units\impl.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\pair.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\ref.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\table.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\type.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\array.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\enum.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\function_traits.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\iterable.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\node_builder.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\signature.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\string.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\stringstream.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\utils.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\world.hpp" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\deprecated.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\doc.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\flecs_c.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\flecs_cpp.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\http.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\json.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\log.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\meta.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\meta_c.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\metrics.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\module.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\os_api_impl.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\pipeline.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\rest.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\script.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\script_math.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\stats.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\system.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\timer.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\units.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\bake_config.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\allocator.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\bitset.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\block_allocator.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\hashmap.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\map.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\sparse.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\stack_allocator.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\strbuf.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\vec.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\os_api.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\addons.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_defines.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_flags.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_internals.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_support.h" />
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_types.h" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\alerts.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\app.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\doc.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\flecs_cpp.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\http.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\journal.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\deserialize.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\deserialize_value.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\json.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_entity.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_field_info.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_iter.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_iter_result.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_iter_result_query.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_iter_result_table.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_query_info.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_type_info.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_value.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_world.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\log.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\api.c">
+      <ObjectFileName>$(IntDir)/src/addons/meta/api.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\c_utils.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\cursor.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\definitions.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\meta.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\rtt_lifecycle.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\serialized.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\metrics.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\module.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\os_api_impl\os_api_impl.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\parser\tokenizer.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\pipeline\frame.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\pipeline\pipeline.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\pipeline\worker.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\query_dsl\parser.c">
+      <ObjectFileName>$(IntDir)/src/addons/query_dsl/parser.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\rest.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\ast.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/ast.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\ast.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/expr/ast.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\parser.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/expr/parser.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\stack.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\util.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/expr/util.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_eval.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/expr/visit_eval.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_fold.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_free.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/expr/visit_free.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_to_str.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/expr/visit_to_str.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_type.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\function.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\functions_builtin.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\functions_math.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\parser.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/parser.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\script.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\serialize.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\template.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\vars.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit_check.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit_eval.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/visit_eval.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit_free.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/visit_free.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit_to_str.c">
+      <ObjectFileName>$(IntDir)/src/addons/script/visit_to_str.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\monitor.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\pipeline_monitor.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\stats.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\system_monitor.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\world_monitor.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\world_summary.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\system\system.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\timer.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\units.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\bootstrap.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\commands.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\component_actions.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\allocator.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\bitset.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\block_allocator.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\hash.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\hashmap.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\map.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\name_index.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\sparse.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\stack_allocator.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\strbuf.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\vec.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\each.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\entity.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\entity_name.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\id.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\instantiate.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\iter.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\misc.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\observable.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\observer.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\on_delete.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\os_api.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\poly.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\api.c">
+      <ObjectFileName>$(IntDir)/src/query/api.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\cache.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\cache_iter.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\change_detection.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\group.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\match.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\order_by.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\compiler\compiler.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\compiler\compiler_term.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_iter.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_member.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_pred.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_sparse.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_toggle.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_trav.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_up.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_utils.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\trav_cache.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\trav_down_cache.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\trav_up_cache.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\trivial_iter.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\query\util.c">
+      <ObjectFileName>$(IntDir)/src/query/util.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\validator.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\ref.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\search.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\stage.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\component_index.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\entity_index.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\ordered_children.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\sparse_storage.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\table.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\table_cache.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\table_graph.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\type_info.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\value.c" />
+    <ClCompile Include="F:\Mira\external\flecs\src\world.c" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="F:\Mira\build\ZERO_CHECK.vcxproj">
+      <Project>{B6521E03-A626-3997-A1BF-80BEF25A943D}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

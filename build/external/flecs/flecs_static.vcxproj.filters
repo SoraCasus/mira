@@ -1,0 +1,924 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\alerts.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\app.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\doc.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\flecs_cpp.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\http.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\journal.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\deserialize.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\deserialize_value.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\json.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_entity.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_field_info.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_iter.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_iter_result.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_iter_result_query.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_iter_result_table.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_query_info.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_type_info.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_value.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\json\serialize_world.c">
+      <Filter>src\addons\json</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\log.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\api.c">
+      <Filter>src\addons\meta</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\c_utils.c">
+      <Filter>src\addons\meta</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\cursor.c">
+      <Filter>src\addons\meta</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\definitions.c">
+      <Filter>src\addons\meta</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\meta.c">
+      <Filter>src\addons\meta</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\rtt_lifecycle.c">
+      <Filter>src\addons\meta</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\meta\serialized.c">
+      <Filter>src\addons\meta</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\metrics.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\module.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\os_api_impl\os_api_impl.c">
+      <Filter>src\addons\os_api_impl</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\parser\tokenizer.c">
+      <Filter>src\addons\parser</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\pipeline\frame.c">
+      <Filter>src\addons\pipeline</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\pipeline\pipeline.c">
+      <Filter>src\addons\pipeline</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\pipeline\worker.c">
+      <Filter>src\addons\pipeline</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\query_dsl\parser.c">
+      <Filter>src\addons\query_dsl</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\rest.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\ast.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\ast.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\parser.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\stack.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\util.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_eval.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_fold.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_free.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_to_str.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\expr\visit_type.c">
+      <Filter>src\addons\script\expr</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\function.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\functions_builtin.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\functions_math.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\parser.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\script.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\serialize.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\template.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\vars.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit_check.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit_eval.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit_free.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\script\visit_to_str.c">
+      <Filter>src\addons\script</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\monitor.c">
+      <Filter>src\addons\stats</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\pipeline_monitor.c">
+      <Filter>src\addons\stats</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\stats.c">
+      <Filter>src\addons\stats</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\system_monitor.c">
+      <Filter>src\addons\stats</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\world_monitor.c">
+      <Filter>src\addons\stats</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\stats\world_summary.c">
+      <Filter>src\addons\stats</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\system\system.c">
+      <Filter>src\addons\system</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\timer.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\addons\units.c">
+      <Filter>src\addons</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\bootstrap.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\commands.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\component_actions.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\allocator.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\bitset.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\block_allocator.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\hash.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\hashmap.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\map.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\name_index.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\sparse.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\stack_allocator.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\strbuf.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\datastructures\vec.c">
+      <Filter>src\datastructures</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\each.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\entity.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\entity_name.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\id.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\instantiate.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\iter.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\misc.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\observable.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\observer.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\on_delete.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\os_api.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\poly.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\api.c">
+      <Filter>src\query</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\cache.c">
+      <Filter>src\query\cache</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\cache_iter.c">
+      <Filter>src\query\cache</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\change_detection.c">
+      <Filter>src\query\cache</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\group.c">
+      <Filter>src\query\cache</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\match.c">
+      <Filter>src\query\cache</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\cache\order_by.c">
+      <Filter>src\query\cache</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\compiler\compiler.c">
+      <Filter>src\query\compiler</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\compiler\compiler_term.c">
+      <Filter>src\query\compiler</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_iter.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_member.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_pred.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_sparse.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_toggle.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_trav.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_up.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\eval_utils.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\trav_cache.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\trav_down_cache.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\trav_up_cache.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\engine\trivial_iter.c">
+      <Filter>src\query\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\util.c">
+      <Filter>src\query</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\query\validator.c">
+      <Filter>src\query</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\ref.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\search.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\stage.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\component_index.c">
+      <Filter>src\storage</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\entity_index.c">
+      <Filter>src\storage</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\ordered_children.c">
+      <Filter>src\storage</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\sparse_storage.c">
+      <Filter>src\storage</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\table.c">
+      <Filter>src\storage</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\table_cache.c">
+      <Filter>src\storage</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\storage\table_graph.c">
+      <Filter>src\storage</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\type_info.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\value.c">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\Mira\external\flecs\src\world.c">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\alerts.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\app.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\c_types.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\component.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\delegate.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\entity.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\entity_view.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\field.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\flecs.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\impl\field.hpp">
+      <Filter>include\flecs\addons\cpp\impl</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\impl\iter.hpp">
+      <Filter>include\flecs\addons\cpp\impl</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\impl\world.hpp">
+      <Filter>include\flecs\addons\cpp\impl</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\iter.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\lifecycle_traits.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\log.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\alerts\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\alerts</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\alerts\builder_i.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\alerts</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\alerts\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\alerts</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\alerts\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\alerts</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\app\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\app</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\app\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\app</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\component\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\component</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\doc\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\doc</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\doc\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\doc</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\entity\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\entity</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\entity\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\entity</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\enum\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\enum</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\event\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\event</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\event\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\event</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\event\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\event</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\id\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\id</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\id\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\id</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\json\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\json</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\meta\cursor.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\meta</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\meta\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\meta</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\meta\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\meta</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\meta\opaque.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\meta</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\metrics\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\metrics</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\metrics\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\metrics</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\metrics\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\metrics</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\module\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\module</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\observer\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\observer</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\observer\builder_i.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\observer</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\observer\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\observer</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\observer\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\observer</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\pipeline\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\pipeline\builder_i.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\pipeline\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\pipeline\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\pipeline</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\query\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\query</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\query\builder_i.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\query</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\query\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\query</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\query\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\query</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\rest\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\rest</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\rest\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\rest</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\script\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\script</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\script\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\script</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\script\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\script</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\stats\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\stats</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\stats\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\stats</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\system\builder.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\system</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\system\builder_i.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\system</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\system\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\system</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\system\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\system</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\term\builder_i.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\term</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\term\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\term</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\term\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\term</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\timer\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\timer</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\timer\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\timer</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\units\decl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\units</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\mixins\units\impl.hpp">
+      <Filter>include\flecs\addons\cpp\mixins\units</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\pair.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\ref.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\table.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\type.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\array.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\builder.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\enum.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\function_traits.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\iterable.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\node_builder.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\signature.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\string.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\stringstream.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\utils\utils.hpp">
+      <Filter>include\flecs\addons\cpp\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\cpp\world.hpp">
+      <Filter>include\flecs\addons\cpp</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\deprecated.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\doc.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\flecs_c.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\flecs_cpp.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\http.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\json.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\log.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\meta.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\meta_c.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\metrics.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\module.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\os_api_impl.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\pipeline.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\rest.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\script.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\script_math.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\stats.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\system.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\timer.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\addons\units.h">
+      <Filter>include\flecs\addons</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\bake_config.h">
+      <Filter>include\flecs</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\allocator.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\bitset.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\block_allocator.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\hashmap.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\map.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\sparse.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\stack_allocator.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\strbuf.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\datastructures\vec.h">
+      <Filter>include\flecs\datastructures</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\os_api.h">
+      <Filter>include\flecs</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\addons.h">
+      <Filter>include\flecs\private</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_defines.h">
+      <Filter>include\flecs\private</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_flags.h">
+      <Filter>include\flecs\private</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_internals.h">
+      <Filter>include\flecs\private</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_support.h">
+      <Filter>include\flecs\private</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\Mira\external\flecs\include\flecs\private\api_types.h">
+      <Filter>include\flecs\private</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\Mira\external\flecs\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{B3797E91-672D-3BE7-8323-855B281FAE04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs">
+      <UniqueIdentifier>{E609C860-A9D6-3E71-89BB-7BA3471F1015}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons">
+      <UniqueIdentifier>{BEF65BF5-3EBA-3895-B728-704B27AE9710}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp">
+      <UniqueIdentifier>{096F0925-6D76-3307-8BE7-9A9D25C97CFD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\impl">
+      <UniqueIdentifier>{292068D7-D987-31C7-8C87-F3D47D56C162}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins">
+      <UniqueIdentifier>{23C44786-02C9-3343-AB8E-9E0F56C8ADB9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\alerts">
+      <UniqueIdentifier>{C6BE2EDB-94FF-3E40-90CE-57DF970E967A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\app">
+      <UniqueIdentifier>{FD300C31-32B2-3C96-A739-7D3A9FB8CDDE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\component">
+      <UniqueIdentifier>{DEC0656E-9DE0-3393-994E-B062A3E0A616}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\doc">
+      <UniqueIdentifier>{0E0A5B0E-1E40-36A7-BF99-D5EF38975301}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\entity">
+      <UniqueIdentifier>{D12CD892-C1CF-34C5-8B2A-DBFE7EDBBE64}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\enum">
+      <UniqueIdentifier>{D83B4B09-2E62-31F1-82EE-F203548E9CBA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\event">
+      <UniqueIdentifier>{194EABBA-C563-3B31-AB38-CA098AA83EE6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\id">
+      <UniqueIdentifier>{6125730D-5422-3DB1-912A-CD26779BF789}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\json">
+      <UniqueIdentifier>{984035FD-30D6-3F7D-A69A-B4C0889269DA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\meta">
+      <UniqueIdentifier>{EAD63EF7-201B-32FF-9DDC-A01466C4AD34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\metrics">
+      <UniqueIdentifier>{0967CF8F-7AD0-3A62-AD74-042828872B9B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\module">
+      <UniqueIdentifier>{5D229675-4D29-3AFF-A642-FD7E3B7ACDE9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\observer">
+      <UniqueIdentifier>{0FAA654E-8973-3993-B563-E350E27F51B9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\pipeline">
+      <UniqueIdentifier>{31FDEE28-C635-3CCB-94F6-A0EF61AB4B7D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\query">
+      <UniqueIdentifier>{F06F8AEC-F723-34E2-888F-E4F514781713}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\rest">
+      <UniqueIdentifier>{9497BEBE-7F85-38BD-9AC3-0F3EF367D0BA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\script">
+      <UniqueIdentifier>{ACF62E6E-647E-3D61-B045-863D05BDB563}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\stats">
+      <UniqueIdentifier>{B0A668A0-A7C0-376A-9883-0D841DF9512A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\system">
+      <UniqueIdentifier>{7047005A-FE32-37DA-97EA-7A44E5E3BE5C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\term">
+      <UniqueIdentifier>{4D07AA4F-C44D-31BB-A339-6A7A82FBD53A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\timer">
+      <UniqueIdentifier>{4031645E-F9F7-32A1-866A-019E7AD456E7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\mixins\units">
+      <UniqueIdentifier>{A60A0594-4270-38AE-B57C-C82CAE99275F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\addons\cpp\utils">
+      <UniqueIdentifier>{8064EC1E-BB69-3816-A97E-8FD920F3BF6B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\datastructures">
+      <UniqueIdentifier>{AFCCB324-B415-3348-8546-E0BA8337E219}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\flecs\private">
+      <UniqueIdentifier>{2DFCB5CE-BE47-3FD2-8EDF-13AC7554F88C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{B1EEAA13-043E-3337-A6CF-9EF39AA600D0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons">
+      <UniqueIdentifier>{62F4C506-E3CA-30A0-A50E-9013A5D582CF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\json">
+      <UniqueIdentifier>{7D52FC15-A4B7-31F6-A13F-46FB9F8B1AAF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\meta">
+      <UniqueIdentifier>{1AF7E468-CCA5-33F9-A6BA-45AC52964132}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\os_api_impl">
+      <UniqueIdentifier>{11995029-5052-374A-AB9F-524EC5FAEFA3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\parser">
+      <UniqueIdentifier>{B370FE6E-1D0B-3F61-92B0-A17139E34C91}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\pipeline">
+      <UniqueIdentifier>{7F9D0CD5-D536-3558-B1E3-2C40B728DA35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\query_dsl">
+      <UniqueIdentifier>{29286D6B-8CBE-323C-8D72-E11B1002E0FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\script">
+      <UniqueIdentifier>{FD060649-843D-3409-A5A9-558573294C74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\script\expr">
+      <UniqueIdentifier>{491F0373-CB53-3A1C-A0B1-BFF36526C0F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\stats">
+      <UniqueIdentifier>{1598640C-D172-3B49-BC23-3464838F67A7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\addons\system">
+      <UniqueIdentifier>{08AC2FF3-36FE-305C-990B-0146132C370E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\datastructures">
+      <UniqueIdentifier>{006E9819-7A3C-3B2D-9EF0-8CD44371A052}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\query">
+      <UniqueIdentifier>{AEEB13A4-1BD7-3FF0-9F37-AC0BD4735285}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\query\cache">
+      <UniqueIdentifier>{02D35CB6-7D13-378F-9084-18EB9F163957}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\query\compiler">
+      <UniqueIdentifier>{7FDC6D0A-957D-3471-B979-36FC239FFA20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\query\engine">
+      <UniqueIdentifier>{B21362EC-9772-34A7-A48F-74CA508BC257}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\storage">
+      <UniqueIdentifier>{DCD646CE-B57A-3A28-8685-6770313CF6B3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

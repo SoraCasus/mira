@@ -1,0 +1,17 @@
+{
+	"InstallScripts" : 
+	[
+		"F:/Mira/build/cmake_install.cmake",
+		"F:/Mira/build/external/cmake_install.cmake",
+		"F:/Mira/build/external/flecs/cmake_install.cmake",
+		"F:/Mira/build/external/glfw/cmake_install.cmake",
+		"F:/Mira/build/external/glfw/src/cmake_install.cmake",
+		"F:/Mira/build/external/glfw/docs/cmake_install.cmake",
+		"F:/Mira/build/external/spdlog/cmake_install.cmake",
+		"F:/Mira/build/MiraEngine/cmake_install.cmake",
+		"F:/Mira/build/MiraEditor/cmake_install.cmake",
+		"F:/Mira/build/Sandbox/cmake_install.cmake",
+		"F:/Mira/build/Launcher/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

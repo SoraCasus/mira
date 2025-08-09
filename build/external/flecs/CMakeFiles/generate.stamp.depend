@@ -1,0 +1,5 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.0/Modules/GNUInstallDirs.cmake
+F:/Mira/external/flecs/CMakeLists.txt
+F:/Mira/external/flecs/cmake/target_default_compile_options.cmake
+F:/Mira/external/flecs/cmake/target_default_compile_warnings.cmake

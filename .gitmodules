@@ -1,0 +1,15 @@
+[submodule "external/glfw"]
+	path = external/glfw
+	url = https://github.com/glfw/glfw
+[submodule "external/spdlog"]
+	path = external/spdlog
+	url = https://github.com/gabime/spdlog
+[submodule "external/flecs"]
+	path = external/flecs
+	url = https://github.com/SanderMertens/flecs
+[submodule "external/CrashCatch"]
+	path = external/CrashCatch
+	url = https://github.com/keithpotz/CrashCatch
+[submodule "external/args"]
+	path = external/args
+	url = https://github.com/Taywee/args

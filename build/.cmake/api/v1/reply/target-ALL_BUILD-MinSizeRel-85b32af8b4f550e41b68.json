@@ -1,0 +1,61 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "docs::@38dce7a113d824fc0c34"
+		},
+		{
+			"id" : "MiraEditor::@230ae34048c8ae0ef8ec"
+		},
+		{
+			"id" : "spdlog::@e2ce52242414c9d53ee8"
+		},
+		{
+			"id" : "Sandbox::@df4fa095c2a3dbacf8fe"
+		},
+		{
+			"id" : "flecs_static::@7e802a9b6ab1a173d850"
+		},
+		{
+			"id" : "glfw::@ca12bac854c2ac6b2230"
+		},
+		{
+			"id" : "Launcher::@ba36c63cfd3c7f5c573b"
+		},
+		{
+			"id" : "MiraEngine::@6b8d2b418cf0fe942304"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"folder" : 
+	{
+		"name" : "CMakePredefinedTargets"
+	},
+	"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}
